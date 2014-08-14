@@ -1,4 +1,4 @@
-#+TITLE: User Equipment
+#+TITLE:
 #+AUTHOR: skkzsh
 #+LANGUAGE: ja
 #+OPTIONS: \n:nil
