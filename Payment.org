@@ -1,0 +1,54 @@
+#+TITLE: Payment
+#+AUTHOR: skkzsh
+#+LANGUAGE: ja
+#+OPTIONS: \n:nil
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="http://skkzsh.github.com/style_sheet/org/org.css" title="org">
+
+* Credit card
+  | Card                   | 用途               | Merit                                                  | Demerit                           |  還元率 (%) | 還元率 (pt/円) | 年会費 [無料条件]    | 明細の反映速度 |
+  |------------------------+--------------------+--------------------------------------------------------+-----------------------------------+-------------+----------------+----------------------+----------------|
+  | [[http://kakaku.com/rex-card/][REX]]                    | 普段               | 還元率が高                                             | 年会費, 明細反映が遅              |        1.75 | 35/2000        | 2700 [50万円以上/年] | 遅             |
+  | [[http://www.jibunbank.co.jp/products/credit_card/][auじぶんセゾン]]         | 電子マネー         | Edy/nanaco/au WalletのChargeでPoint付与, QUICPay利用可 | 明細反映が遅                      |        1.00 | 1/100          | 0                    | 遅             |
+  | [[http://www.smbc.co.jp/kojin/sougou/firstpack/][SMBC (三井住友Classic)]] | [[http://www.pitapa.com/][PiTaPa]], Cache Card | 明細反映が速                                           | Pointがx                          |        0.50 | 5/1000         | 1350 [1回以上/年]    | 速             |
+  | au Wallet              | 普段, Prepaid      | 明細が詳細, 反映が即時, Prepaid                        | 要Charge, 支払未対応のServiceあり | 1.00 + 0.50 | 1/100 + 1/200  | -                    | 即             |
+
+
+* Traffic
+** IC
+   | IC           | 用途   | Merit                            | Demerit              | Pay  |                  還元率 | 使用Credit Card |  総還元率 (%) | 履歴       | Auto Charge | Deposit |
+   |--------------+--------+----------------------------------+----------------------+------+-------------------------+-----------------+---------------+------------+-------------+---------|
+   | [[http://www.jreast.co.jp/mobilesuica][Mobile Suica]] |        | おサイフケータイ                 | 年会費               | Pre  |                       0 | VIEW Plus       |          1.50 | 50件       | o           |         |
+   | [[https://www.jr-odekake.net/icoca/about/smarticoca.html][Smart ICOCA]]  |        | 還元率が高                       | ChargeがJR西の駅のみ | Pre  | JR西であれば, 1pt/200円 | [[http://kakaku.com/rex-card/][REX]]             | (0.50 +) 1.75 | 半年/500件 | x           | あり    |
+   | [[http://www.pitapa.com/][PiTaPa]]       | エリア | 関西なら独自割引あり, 履歴が詳細 | 関西圏外でMeritなし  | Post |                       0 | 三井住友        |          0.50 | 半年       | o           |         |
+   | PASMO        |        |                                  |                      | Pre  |                         |                 |               |            |             | あり    |
+
+** Ticket
+   | Ticket      | Reduction                                                            |
+   |-------------+----------------------------------------------------------------------|
+   | 切符        | -                                                                    |
+   | 定期券      |                                                                      |
+   | 回数券      | 約1割引, 余る可能性あり                                              |
+   | Suica/ICOCA | Credit CardなどでPointあり                                           |
+   | [[http://www.pitapa.com/][PiTaPa]]      | 関西なら路線ごとに利用額/回数などで独自割引などあり, [[http://www.kotsu.city.osaka.lg.jp/general/eigyou/price/price_menu/ic_card/mystyle_goannai/pitapa-waribiki-up.html][大阪市営は1割引]] |
+
+** Line
+   | Line       | Ticket                     |
+   |------------+----------------------------|
+   | 北大阪急行 | 回数券                     |
+   | 大阪市営   | [[http://www.pitapa.com/][PiTaPa]]                     |
+   | JR西       | 回数券, ICOCA/Suica/[[http://www.pitapa.com/][PiTaPa]] |
+   | 関東       | Suica/ICOCA                |
+
+
+* 電子マネー
+  | Money        | おサイフケータイ | Pay  | 還元率 (pt/円)      | 使用Credit Card | 総還元率 (%) | 履歴       | Auto Charge | auかんたん決済 | Merit                    | Demerit                           |
+  |--------------+------------------+------+---------------------+-----------------+--------------+------------+-------------+----------------+--------------------------+-----------------------------------|
+  | au Wallet    | x                | Pre  | 1/200               | セゾン          |         1.50 | 半年       | o           | o              | 履歴が詳細, 使える所が多 | 接触型                            |
+  | [[http://www.rakuten-edy.co.jp/][Edy]]          | o                | Pre  | 1/200               | セゾン          |         1.50 | 6件        | o           | o              | 使える所が多             | 履歴がx                           |
+  | [[https://www.nanaco-net.jp/index_pc.html][nanaco]]       | o                | Pre  | 1/100               | セゾン          |         2.00 | 3ヶ月      | x           | x              | 還元率が高               | 使える所が少                      |
+  | [[http://www.jreast.co.jp/mobilesuica][Mobile Suica]] | o                | Pre  |                     | VIEW Plus       |         1.5+ | 50件       | o           | o              | 交通系, 使える所が多     | 年会費                            |
+  | [[https://www.jr-odekake.net/icoca/about/smarticoca.html][Smart ICOCA]]  | x                | Pre  |                     | [[http://kakaku.com/rex-card/][REX]]             |         1.75 | 半年/500件 | x           | x              | 交通系, 使える所が多     | ChargeがJR西の駅のみ, IC Cardのみ |
+  | [[http://www.pitapa.com/][PiTaPa]]       | x                | Post | 1/100 ([[http://www.pitapa.com/shop/shopdepoint.html][ShopでPoint]]) | 三井住友        |         1.50 | 半年       | o           | x              | 履歴が詳細               | 関西圏外で使えない, IC Cardのみ   |
+  |--------------+------------------+------+---------------------+-----------------+--------------+------------+-------------+----------------+--------------------------+-----------------------------------|
+  | WAON         | o                | Pre  | 1/200               |                 |              |            |             | x              |                          |                                   |
+  | [[http://www.quicpay.jp/][QUICPay]]      | o                | Post |                     | セゾン          |         1.00 | 6件        | -           | -              |                          | 履歴がx                           |

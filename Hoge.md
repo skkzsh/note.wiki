@@ -1,2 +1,0 @@
-# Hoge
-Hoge Hoge
