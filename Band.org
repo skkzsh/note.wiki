@@ -5,6 +5,7 @@
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="http://skkzsh.github.com/style_sheet/org/white-org.css" title="org">
 
 | Band      | 1    | 3      | 11      | 18   | 19   | 21   | 41      |
+|-----------+------+--------+---------+------+------+------+---------|
 | Frequency | 2.1G | 1.8G   | 1.5G    | 800M | 800M | 1.5G | 2.5G    |
 | Others    |      |        |         |      |      |      | TDD     |
 |-----------+------+--------+---------+------+------+------+---------|
