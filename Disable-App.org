@@ -6,37 +6,31 @@
 
 * LGL22
 ** Others
-   #+BEGIN_VERSE
-   Facebook
-   Google+
-   Play Game
-   Task
-   Calendar
-   NoteBook
-   Memo Widget
-   お気に入り連絡先ウィジェット
-   #+END_VERSE
+   - Facebook
+   - Google+
+   - Play Game
+   - Task
+   - Calendar
+   - NoteBook
+   - Memo Widget
+   - お気に入り連絡先ウィジェット
 
 ** au
-   #+BEGIN_VERSE
-   auかんたん設定
-   LISMO
-   Friends Note
-   Global Passport
-   Gree Market
-   BarcodeReader
-   スマートフォン自動診断
-   おはなしアシスタント
-   au Cloud ライブ壁紙
-   KKBOX
-   TOLOT PhotoBook
-   カーナビデータ通信設定
-   #+END_VERSE
+   - auかんたん設定
+   - LISMO
+   - Friends Note
+   - Global Passport
+   - Gree Market
+   - BarcodeReader
+   - スマートフォン自動診断
+   - おはなしアシスタント
+   - au Cloud ライブ壁紙
+   - KKBOX
+   - TOLOT PhotoBook
+   - カーナビデータ通信設定
 
 ** LG
-   #+BEGIN_VERSE
-   MultiPhoto
-   SlideWindow
-   LifeSquare
-   Life Square Log Manager
-   #+END_VERSE
+   - MultiPhoto
+   - SlideWindow
+   - LifeSquare
+   - Life Square Log Manager
