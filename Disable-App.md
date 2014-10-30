@@ -1,10 +1,5 @@
-#+AUTHOR: skkzsh
-#+LANGUAGE: ja
-#+OPTIONS: \n:nil
-#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="http://skkzsh.github.com/style_sheet/org/white-org.css" title="org">
-
-* LGL22
-** Others
+# LGL22
+## Others
    - Facebook
    - Google+
    - Play Game
@@ -14,7 +9,7 @@
    - Memo Widget
    - お気に入り連絡先ウィジェット
 
-** au
+## au
    - auかんたん設定
    - LISMO
    - Friends Note
@@ -28,7 +23,7 @@
    - TOLOT PhotoBook
    - カーナビデータ通信設定
 
-** LG
+## LG
    - MultiPhoto
    - SlideWindow
    - LifeSquare
