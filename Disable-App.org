@@ -6,6 +6,7 @@
 
 * LGL22
 ** Others
+   #+BEGIN_VERSE
    Facebook
    Google+
    Play Game
@@ -14,8 +15,10 @@
    NoteBook
    Memo Widget
    お気に入り連絡先ウィジェット
+   #+END_VERSE
 
 ** au
+   #+BEGIN_VERSE
    auかんたん設定
    LISMO
    Friends Note
@@ -28,10 +31,12 @@
    KKBOX
    TOLOT PhotoBook
    カーナビデータ通信設定
+   #+END_VERSE
 
 ** LG
+   #+BEGIN_VERSE
    MultiPhoto
    SlideWindow
    LifeSquare
    Life Square Log Manager
-
+   #+END_VERSE
