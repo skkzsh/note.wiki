@@ -1,5 +1,6 @@
 # Common
   - Google+
+  - Play Game
   - Calendar
 
 # Nexus 7
@@ -33,6 +34,7 @@
   - Memo Widget
   - File Manager
   - Music
+  - Video Editor
   - MultiPhoto
   - LifeSquare
   - Life Square Log Manager
