@@ -1,7 +1,6 @@
 # Common
   - Google+
   - Play Game
-  - Calendar
 
 # Nexus 7
   - Mail
@@ -29,6 +28,7 @@
   - Gree Market
 
 ## LG
+  - Calendar
   - Task
   - NoteBook
   - Memo Widget
