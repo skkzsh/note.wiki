@@ -55,7 +55,12 @@
   - docomo mail
   - Media Player
   - Schedule & Memo
+  - Auto GPS
+  - docomo cloud設定
+  - docomo音声入力
+  - docomo文字編集
 
 ## Sony
   - PlayStation Video
   - Movie Creator
+  - AR Effect
