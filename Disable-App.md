@@ -5,7 +5,7 @@
   - Google+
   - Play Game
   - Play Music
-　- Hangouts
+  - Hangouts
 
 # Nexus 7
 
