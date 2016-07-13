@@ -57,6 +57,7 @@
   - Schedule & Memo
   - Auto GPS
   - docomo cloud設定
+  - docomo Initialization
   - docomo音声入力
   - docomo文字編集
 
