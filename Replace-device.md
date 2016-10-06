@@ -13,7 +13,6 @@
    - home launcher
    - SwipePad
    - AppOrg
-   - Jota+
    - ES File Explorer
 
 ### Others
