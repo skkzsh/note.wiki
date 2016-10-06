@@ -16,6 +16,6 @@
    - Jota+
    - ES File Explorer
 
-#### Others
+### Others
    - photos
    - directory
