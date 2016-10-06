@@ -10,7 +10,7 @@
 
 ## Backup
 ### Apps
-   - Home Launcher
+   - home launcher
    - SwipePad
    - AppOrg
    - Jota+
