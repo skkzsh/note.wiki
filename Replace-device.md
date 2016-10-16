@@ -1,12 +1,12 @@
 # Common
 ## Move
    - [ ] multi-factor authentication (Google, Apple, Microsoft, bank)
+   - [ ] Google Authenticator
    - [ ] LINE
 
 # Android
 ## Move
    - [ ] おサイフケータイ
-   - [ ] Google Authenticator
 
 ## Backup
 ### Apps
