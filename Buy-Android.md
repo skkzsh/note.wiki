@@ -11,3 +11,4 @@
 - [ ] notification bar
 - [ ] latest OS
 - [ ] SIM unlock
+- [ ] tethering
