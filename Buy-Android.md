@@ -4,6 +4,7 @@
 - [ ] LED
 - [ ] bezel狭
 - [ ] display size
+- [ ] band
 
 # SW
 - [ ] software key
