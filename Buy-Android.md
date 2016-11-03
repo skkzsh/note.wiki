@@ -10,3 +10,4 @@
 - [ ] software key
 - [ ] notification bar
 - [ ] latest OS
+- [ ] SIM unlock
