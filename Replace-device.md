@@ -2,12 +2,10 @@
 ## Move
    - [ ] multi-factor authentication (Google, Apple, Microsoft, bank)
    - [ ] Google Authenticator
+   - [ ] おサイフケータイ
    - [ ] LINE
 
 # Android
-## Move
-   - [ ] おサイフケータイ
-
 ## Backup
 ### Apps
    - [ ] home launcher
