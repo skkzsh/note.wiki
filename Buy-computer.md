@@ -5,7 +5,7 @@
 - [ ] authentication
 
 ## note
-- [ ] 薄さ, 重量, 大きさ
+- [ ] 薄さ, 重さ, 大きさ
 - [ ] battery時間
 - [ ] touch pad, touch panel
 
