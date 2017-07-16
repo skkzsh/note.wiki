@@ -1,6 +1,6 @@
 # Common
 ## Move
-   - [ ] multi-factor authentication (Google, Apple, Microsoft, bank)
+   - [ ] multi-factor authentication ([Google](https://www.google.co.jp/intl/ja/landing/2step), Apple, [Microsoft](https://docs.microsoft.com/ja-jp/azure/multi-factor-authentication/end-user/microsoft-authenticator-app-how-to), bank)
    - [ ] [Google Authenticator](https://github.com/google/google-authenticator-android)
    - [ ] おサイフケータイ
    - [ ] LINE
