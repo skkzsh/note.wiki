@@ -1,7 +1,7 @@
 # Common
 ## Move
    - [ ] multi-factor authentication (Google, Apple, Microsoft, bank)
-   - [ ] Google Authenticator
+   - [ ] [Google Authenticator](https://github.com/google/google-authenticator-android)
    - [ ] おサイフケータイ
    - [ ] LINE
 
@@ -9,7 +9,7 @@
 ## Backup
 ### Apps
    - [ ] home launcher
-   - [ ] SwipePad
+   - [ ] [SwipePad](https://play.google.com/store/apps/details?id=mobi.conduction.swipepad.android)
    - [ ] AppOrg
    - [ ] ES File Explorer
 
