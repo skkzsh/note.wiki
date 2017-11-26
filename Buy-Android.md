@@ -1,14 +1,15 @@
 # HW
 - [ ] おサイフケータイ
-- [ ] fingerprint
+- [ ] fingerprint (location)
 - [ ] LED
 - [ ] bezel狭
 - [ ] display size
 - [ ] band
 
 # SW
-- [ ] software key
 - [ ] notification bar
+- [ ] software key
 - [ ] latest OS
 - [ ] SIM unlock
 - [ ] tethering
+
