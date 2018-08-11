@@ -10,6 +10,5 @@
 - [ ] notification bar
 - [ ] software key
 - [ ] latest OS
-- [ ] SIM unlock
 - [ ] tethering
 
