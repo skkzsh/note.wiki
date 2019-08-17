@@ -1,4 +1,5 @@
 # HW
+
 - [ ] おサイフケータイ
 - [ ] authentication
   - [ ] fingerprint (location)
@@ -9,8 +10,8 @@
 - [ ] band
 
 # SW
+
 - [ ] notification bar
 - [ ] software key
 - [ ] latest OS
 - [ ] tethering
-
