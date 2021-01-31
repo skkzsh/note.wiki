@@ -5,9 +5,11 @@
   - [ ] fingerprint (location)
   - [ ] face
 - [ ] LED
+- [ ] 画面アンビエント表示
 - [ ] bezel狭
 - [ ] display size
 - [ ] band
+- [ ] eSIM
 
 # SW
 
