@@ -2,9 +2,9 @@
 
 ## Move
 
-- [ ] multi-factor authentication ([Google](https://www.google.co.jp/intl/ja/landing/2step), [Apple](https://support.apple.com/ja-jp/HT204915), [Microsoft](https://docs.microsoft.com/ja-jp/azure/multi-factor-authentication/end-user/microsoft-authenticator-app-how-to), bank)
-- [ ] [Google Authenticator](https://github.com/google/google-authenticator-android)
-- [ ] おサイフケータイ
+- [ ] multi-factor authentication ([Google](https://www.google.co.jp/intl/ja/landing/2step), [Apple](https://support.apple.com/ja-jp/HT204915), [Microsoft](https://docs.microsoft.com/ja-jp/azure/multi-factor-authentication/end-user/microsoft-authenticator-app-how-to), bank) :key:
+- [ ] [Google Authenticator](https://github.com/google/google-authenticator-android) :key:
+- [ ] おサイフケータイ :moneybag:
 - [ ] LINE
 
 # Android
@@ -20,5 +20,6 @@
 
 ### Others
 
-- [ ] photos
-- [ ] directory
+- [ ] photos :camera:
+- [ ] directory :file_folder:
+

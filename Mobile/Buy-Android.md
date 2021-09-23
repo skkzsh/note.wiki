@@ -1,19 +1,20 @@
 # HW
 
-- [ ] おサイフケータイ
-- [ ] authentication
-  - [ ] fingerprint (location)
+- [ ] おサイフケータイ :moneybag:
+- [ ] authentication :key:
+  - [ ] fingerprint (location) :point_up:
   - [ ] face
-- [ ] LED
+- [ ] LED :flashlight:
 - [ ] 画面アンビエント表示
 - [ ] bezel狭
 - [ ] display size
-- [ ] band
-- [ ] eSIM
+- [ ] band :satellite:
+- [ ] eSIM :signal_strength:
 
 # SW
 
-- [ ] notification bar
-- [ ] software key
-- [ ] latest OS
-- [ ] tethering
+- [ ] notification bar :bell:
+- [ ] software key :keyboard:
+- [ ] latest OS :robot:
+- [ ] tethering :signal_strength:
+
