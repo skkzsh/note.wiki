@@ -23,4 +23,4 @@
 
 - [ ] photos :camera:
 - [ ] directory :file_folder:
-
+- [ ] Smart Lock
