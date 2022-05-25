@@ -6,6 +6,8 @@
 - [ ] [Google Authenticator](https://github.com/google/google-authenticator-android) :key:
 - [ ] おサイフケータイ :moneybag:
 - [ ] LINE
+
+## See
 - [ ] Bluetooth
 
 # Android
@@ -23,4 +25,7 @@
 
 - [ ] photos :camera:
 - [ ] directory :file_folder:
+
+## See
 - [ ] Smart Lock
+- [ ] Widget
