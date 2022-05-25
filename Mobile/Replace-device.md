@@ -6,6 +6,7 @@
 - [ ] [Google Authenticator](https://github.com/google/google-authenticator-android) :key:
 - [ ] おサイフケータイ :moneybag:
 - [ ] LINE
+- [ ] Bluetooth
 
 # Android
 
