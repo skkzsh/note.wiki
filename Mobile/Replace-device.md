@@ -2,7 +2,7 @@
 
 ## Move
 
-- [ ] multi-factor authentication ([Google](https://www.google.co.jp/intl/ja/landing/2step), [Apple](https://support.apple.com/ja-jp/HT204915), [Microsoft](https://docs.microsoft.com/ja-jp/azure/multi-factor-authentication/end-user/microsoft-authenticator-app-how-to), bank) :key:
+- [ ] multi-factor authentication ([Google](https://www.google.co.jp/intl/ja/landing/2step), [Apple](https://support.apple.com/ja-jp/HT204915), [Microsoft](https://docs.microsoft.com/ja-jp/azure/multi-factor-authentication/end-user/microsoft-authenticator-app-how-to), bank, [Authy](https://authy.com)) :key:
 - [ ] [Google Authenticator](https://github.com/google/google-authenticator-android) :key:
 - [ ] おサイフケータイ :moneybag:
 - [ ] LINE
