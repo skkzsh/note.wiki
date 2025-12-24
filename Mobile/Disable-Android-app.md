@@ -1,23 +1,23 @@
-# Common
+## Common
 
 - Facebook
 
-# Google
+## Google
 
 - Google+
 - Play Game
 - Play Music
 - Hangouts
 
-# Nexus 7
+## Nexus 7
 
-# LGL22
+## LGL22
 
-## Others
+### Others
 
 - お気に入り連絡先ウィジェット
 
-## au
+### au
 
 - auかんたん設定
 - うたパス
@@ -35,7 +35,7 @@
 - カーナビデータ通信設定
 - Gree Market
 
-## LG
+### LG
 
 - Calendar
 - Task
@@ -49,15 +49,15 @@
 - Life Square Log Manager
 - 取扱説明書
 
-# Xperia
+## Xperia
 
-## Others
+### Others
 
 - Email
 - ワンセグ
 - File Commander
 
-## docomo
+### docomo
 
 - d menu
 - docomo backup
@@ -70,7 +70,7 @@
 - docomo音声入力
 - docomo文字編集
 
-## Sony
+### Sony
 
 - PlayStation Video
 - Movie Creator

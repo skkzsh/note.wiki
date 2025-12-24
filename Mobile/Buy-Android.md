@@ -1,4 +1,4 @@
-# HW
+## HW
 
 - [ ] おサイフケータイ :moneybag:
 - [ ] authentication :key:
@@ -11,7 +11,7 @@
 - [ ] band :satellite:
 - [ ] eSIM :signal_strength:
 
-# SW
+## SW
 
 - [ ] notification bar :bell:
 - [ ] software key :keyboard:
