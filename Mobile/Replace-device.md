@@ -19,7 +19,6 @@
 - [ ] home launcher
 - [ ] [SwipePad](https://play.google.com/store/apps/details?id=mobi.conduction.swipepad.android)
 - [ ] AppOrg
-- [ ] ES File Explorer
 
 #### Others
 
