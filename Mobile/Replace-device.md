@@ -15,6 +15,9 @@
 
 ### Backup
 
+### Device
+- [ ] make.com
+
 #### Apps
 
 - [ ] home launcher
